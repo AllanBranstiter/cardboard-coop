@@ -1,0 +1,35 @@
+{
+  "name": "cardboard-coop",
+  "version": "1.0.0",
+  "description": "Revolutionary sports card marketplace with 3-part enhanced trading system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'Static build complete'",
+    "test": "echo 'No tests yet'"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "compression": "^1.7.4",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5"
+  },
+  "keywords": [
+    "sports-cards",
+    "marketplace",
+    "trading",
+    "escrow",
+    "low-fees"
+  ],
+  "author": "Cardboard Co-Op Team",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cardboard-coop/cardboard-coop.git"
+  },
+  "homepage": "https://cardboardcoop.com"
+}

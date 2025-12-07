@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardboard Co-Op - The Low-Fee Sports Card Marketplace</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>Cardboard Co-Op</h1>
+            </div>
+            <div class="nav-links desktop-only">
+                <a href="#browse" class="nav-link">Browse</a>
+                <a href="#sell" class="nav-link">Sell</a>
+                <a href="#trade" class="nav-link">Trade</a>
+<a href="#how-it-works" class="nav-link">How It Works</a>
+            </div>
+            <div class="nav-actions">
+                <div class="wallet-balance desktop-only">
+                    <span class="wallet-icon">💰</span>
+                    <span class="balance">$242.50</span>
+                    <span class="dropdown-arrow">▼</span>
+                </div>
+                <button class="btn btn-primary" id="loginBtn">Sign In</button>
+                <button class="mobile-menu-btn mobile-only">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <button class="mobile-menu-close">✕</button>
+            <a href="#browse" class="mobile-nav-link">🔍 Browse Cards</a>
+            <a href="#sell" class="mobile-nav-link">📦 Sell a Card</a>
+            <a href="#trade" class="mobile-nav-link">🤝 My Trades</a>
+            <a href="#collection" class="mobile-nav-link">📚 My Collection</a>
+            <a href="#wallet" class="mobile-nav-link">💰 Wallet & Settings</a>
+            <a href="#help" class="mobile-nav-link">❓ Help & Support</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">The Low-Fee Sports Card Marketplace</h1>
+            <p class="hero-subtitle">Buy, Sell & Trade with Confidence • Secured by Escrow</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary btn-large" id="getStartedBtn">Get Started Free</button>
+                <button class="btn btn-secondary btn-large" id="browseCardsBtn">Browse Cards</button>
+            </div>
+            
+            <!-- Value Props -->
+            <div class="value-props">
+                <div class="value-prop">
+                    <div class="value-icon">💰</div>
+                    <h3>LOW FEES</h3>
+                    <p>2-3% total<br>vs 10-13%</p>
+                </div>
+                <div class="value-prop">
+                    <div class="value-icon">🛡️</div>
+                    <h3>SECURE</h3>
+                    <p>Escrow<br>Protection</p>
+                </div>
+                <div class="value-prop">
+                    <div class="value-icon">🤝</div>
+                    <h3>TRADING</h3>
+                    <p>Card+Cash<br>Swaps</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Cards Section -->
+    <section class="featured-section">
+        <h2 class="section-title">🔥 Featured Cards 🔥</h2>
+        <div class="card-grid" id="featuredCards">
+            <!-- Cards will be populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Category Browse Section -->
+    <section class="browse-section">
+        <h2 class="section-title">Browse by Category</h2>
+        <div class="category-grid">
+            <div class="category-card" data-sport="baseball">
+                <div class="category-icon">⚾</div>
+                <h3>Baseball</h3>
+                <p>12,845 cards</p>
+            </div>
+            <div class="category-card" data-sport="basketball">
+                <div class="category-icon">🏀</div>
+                <h3>Basketball</h3>
+                <p>8,234 cards</p>
+            </div>
+            <div class="category-card" data-sport="football">
+                <div class="category-icon">🏈</div>
+                <h3>Football</h3>
+                <p>6,789 cards</p>
+            </div>
+            <div class="category-card" data-sport="hockey">
+                <div class="category-icon">🏒</div>
+                <h3>Hockey</h3>
+                <p>2,456 cards</p>
+            </div>
+            <div class="category-card" data-sport="non-sport">
+                <div class="category-icon">🎯</div>
+                <h3>Non-Sport</h3>
+                <p>3,567 cards</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How Cardboard Co-Op Works</h2>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Fund Your Wallet</h3>
+                    <p>Add money once, buy instantly with no fees per transaction</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Browse & Buy</h3>
+                    <p>Search thousands of cards with advanced filtering and smart suggestions</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Secure Trading</h3>
+                    <p>3-part system with escrow deposits that protects everyone</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Trading Demo Section -->
+    <section class="trading-demo">
+        <div class="container">
+            <h2 class="section-title">Enhanced Trading System</h2>
+            <p class="section-subtitle">The industry's first 3-part agreement system with secured deposits</p>
+            
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Card Agreement</h3>
+                    <p>Both parties agree on exact cards and values being traded</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Shipping Method</h3>
+                    <p>Agree on shipping methods and evidence requirements</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Deposit Terms</h3>
+                    <p>Security deposits held until successful completion</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center;">
+                <button class="btn btn-primary btn-large" id="tryTradingBtn">Try Enhanced Trading</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Safety Section -->
+    <section class="trust-section">
+        <div class="container">
+            <h2 class="section-title">Your Transactions Are Protected</h2>
+            <div class="trust-features">
+                <div class="trust-feature">
+                    <div class="trust-icon">🛡️</div>
+                    <h3>Escrow Protection</h3>
+                    <p>Your money is held safely until you confirm receipt</p>
+                </div>
+                <div class="trust-feature">
+                    <div class="trust-icon">📸</div>
+                    <h3>Evidence Required</h3>
+                    <p>Shipping proof required for all trades and sales</p>
+                </div>
+                <div class="trust-feature">
+                    <div class="trust-icon">⚖️</div>
+                    <h3>Dispute Resolution</h3>
+                    <p>Fair burden-of-proof system protects honest users</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cardboard Co-Op</h3>
+                    <p>The secure, low-fee marketplace where sports card collectors buy, sell, and trade with confidence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#browse">Browse Cards</a></li>
+                        <li><a href="#sell">Sell Cards</a></li>
+                        <li><a href="#trade">Enhanced Trading</a></li>
+                        <li><a href="#wallet">Wallet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#help">Help Center</a></li>
+                        <li><a href="#safety">Trust & Safety</a></li>
+                        <li><a href="#contact">Contact Support</a></li>
+                        <li><a href="#community">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#terms">Terms</a></li>
+                        <li><a href="#privacy">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cardboard Co-Op. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals and Overlays -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="authModal">
+            <!-- Auth modal content will be loaded here -->
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/wallet.js"></script>
+    <script src="js/trading.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
